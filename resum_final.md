@@ -1,0 +1,1 @@
+Generem el fitxer final.
